@@ -1,5 +1,5 @@
 ---
-title: posts
+title: log
 nav: true
 order: 1
 sort: date

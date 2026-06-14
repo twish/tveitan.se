@@ -46,8 +46,8 @@ Its frontmatter controls navigation and how it surfaces:
 
 ```yaml
 ---
-title: posts
-nav: true          # show in the top nav (~ / posts / projects)
+title: log
+nav: true          # show in the top nav (~ / log / projects)
 order: 1
 sort: date         # list entries newest-first (or "order")
 style: doom-sunset # optional banner style for the listing page
@@ -59,8 +59,8 @@ home:
 intro markdown shown above the listing
 ```
 
-- `/posts` is a generated listing of that folder's entries; individual entries
-  stay out of the nav, so it stays short as posts grow.
+- `/log` is a generated listing of that folder's entries; individual entries
+  stay out of the nav, so it stays short as entries grow.
 - The start page auto-composes a block per section (latest N or a pinned set).
 
 ## Layout

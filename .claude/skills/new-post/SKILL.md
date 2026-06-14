@@ -15,7 +15,7 @@ Create a new post for tveitan.se as a markdown file under `content/`.
 2. **Get the idea.** If the user gave a topic, use it. If vague, ask one
    sharp question, not five.
 3. **Pick a slug.** Lowercase, hyphenated, no date prefix:
-   `content/posts/<slug>.md`. Check it doesn't already exist.
+   `content/log/<slug>.md`. Check it doesn't already exist.
 4. **Write the frontmatter** per the contract in voice.md. Set `date` to today,
    `order` to one more than the highest existing post `order`. Pick a random
    `style` in 0–59 and write it in, so the heading look is frozen at creation
@@ -29,7 +29,7 @@ Create a new post for tveitan.se as a markdown file under `content/`.
    genuinely relevant to the content, never as decoration.
 7. **Don't deploy.** Writing the file is the whole job — the running server
    renders it live on the next request. Mention the local URL
-   (`/posts/<slug>`) so the user can preview.
+   (`/log/<slug>`) so the user can preview.
 
 ## Don'ts
 

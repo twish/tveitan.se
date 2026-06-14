@@ -12,7 +12,7 @@ Edit a file → the version changes → the cache busts → the change is live o
 next request. No restart.
 
 ```
-                          REQUEST  GET /posts/hello
+                          REQUEST  GET /log/hello
                               │
                               ▼
         ┌───────────────────────────────────────────────┐
@@ -43,7 +43,7 @@ next request. No restart.
                             ┌──── PLUGGABLE SEAMS (swap = reskin engine) ─────┘  │
                             │                                                    │
          ContentSource ◄────┤   NavRenderer = unix             HeadingRenderer = ascii
-          folder source     │    (~ / posts / hello,            (figlet banner +
+          folder source     │    (~ / log / hello,              (figlet banner +
           [other backends]  │     ls of the current dir)        style system)
 ```
 
@@ -67,12 +67,12 @@ an `_index.md`, whose frontmatter controls navigation and how it surfaces.
    ├── 404.md
    ├── media/...  ───────────────►  served under /media/
    │
-   ├── posts/                       ┌─ _index.md = SECTION definition ──┐
+   ├── log/                         ┌─ _index.md = SECTION definition ──┐
    │   ├── _index.md ──────────────►│ nav: true   order   sort: date    │
    │   ├── hello.md                 │ home: { mode: latest, count: 3 }  │
    │   └── ...                      └───────────────────────────────────┘
-   │                                  → nav entry         ~ / [ posts/ ]
-   │                                  → /posts listing page
+   │                                  → nav entry         ~ / [ log/ ]
+   │                                  → /log listing page
    │                                  → start-page block (latest N)
    │
    └── projects/
@@ -92,7 +92,7 @@ an `_index.md`, whose frontmatter controls navigation and how it surfaces.
 
 - **Pages** (top-level `content/*.md`) and **sections** (`nav: true`) appear in
   the nav; individual entries inside a section do not, so the nav stays short as
-  posts grow.
+  entries grow.
 - **`/<section>`** is a generated listing of that folder's entries, sorted by
   date or order.
 - The **start page** auto-composes a block per section — its latest N entries or

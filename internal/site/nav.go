@@ -10,7 +10,7 @@ import (
 )
 
 // UnixNav renders navigation the way a shell shows location: a pwd breadcrumb
-// (~ / posts / hello) and the ls of the current directory as [ a | b | c ],
+// (~ / log / hello) and the ls of the current directory as [ a | b | c ],
 // with directories suffixed "/" and the current entry highlighted. It satisfies
 // render.NavRenderer.
 type UnixNav struct{}
