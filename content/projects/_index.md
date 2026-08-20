@@ -9,6 +9,7 @@ home:
   pinned:
     - projects/kbmkr
     - projects/tveitan.se
+    - projects/lifthrasir
 ---
 
 Things I build.
