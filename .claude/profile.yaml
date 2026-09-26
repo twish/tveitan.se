@@ -1,0 +1,4 @@
+# Repo override: this site ships straight on master; the personal identity
+# default (branch base: develop) is for app repos with a promotion ladder.
+branch:
+  base: master
