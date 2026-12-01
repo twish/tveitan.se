@@ -1,21 +1,24 @@
-# Runs the site as a container behind the existing Caddy on the VPS, same
-# pattern as tidder. Caddy reaches it by service name over the shared external
-# "web" network and reverse-proxies tveitan.se to tveitan:8080. Markdown and
-# theme are bind-mounted so edits on the VPS go live without rebuilding.
+# Runs the site as a container behind the existing Caddy on the host. Caddy
+# reaches it by service name over the shared external "public" network and
+# reverse-proxies tveitan.se to tveitan:8080. Markdown and theme are
+# bind-mounted so edits on the host go live without rebuilding.
 services:
   tveitan:
     image: ghcr.io/twish/tveitan.se:latest
     build: .
     container_name: tveitan-web
     restart: unless-stopped
+    # It shares a network with the proxy; without NET_RAW it cannot pose as it.
+    cap_drop:
+      - ALL
     volumes:
       - ./content:/content:ro
       - ./theme:/theme:ro
     networks:
-      - web
+      - public
     expose:
       - "8080"
 
 networks:
-  web:
+  public:
     external: true

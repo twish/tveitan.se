@@ -128,7 +128,8 @@ robots: true
 
 ## Deploy
 
-Runs as a container behind a reverse proxy with automatic TLS.
+Runs as a container behind a reverse proxy, reached through a Cloudflare
+tunnel; TLS ends at Cloudflare.
 
 ```sh
 ./deploy           # sync content + theme (live, no rebuild)
@@ -136,5 +137,5 @@ Runs as a container behind a reverse proxy with automatic TLS.
 ```
 
 First-time setup: install the `caddy/tveitan.caddy` snippet into the proxy's
-config, point DNS at the host, and reload the proxy (it provisions TLS). The
+config, reload the proxy, and point DNS at the tunnel. The
 host/path specifics live in a local, untracked notes file.
